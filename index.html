@@ -1,0 +1,5 @@
+<div style="position: relative; max-width: 600px;">
+  <img src="after.jpg" alt="After" style="width: 100%; display: block;">
+  <img src="before.jpg" class="before-img" style="position: absolute; top:0; left:0; width:100%; height:100%; object-fit: cover; clip-path: inset(0 50% 0 0);">
+  <input type="range" min="0" max="100" value="50" oninput="document.querySelector('.before-img').style.clipPath = `inset(0 ${100 - this.value}% 0 0)`" style="position: absolute; top: 50%; width: 100%; transform: translateY(-50%); cursor: ew-resize;">
+</div>
